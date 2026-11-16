@@ -5,21 +5,21 @@
 class Docmap < Formula
   desc "Instant documentation structure for LLMs and humans"
   homepage "https://github.com/JordanCoin/docmap"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/JordanCoin/docmap/releases/download/v0.5.0/docmap_0.5.0_darwin_amd64.tar.gz"
-      sha256 "0d13f0f6981aff989c7a4db4a3618c0b8e5764f367642d4cb94d65c45f26d6e9"
+      url "https://github.com/JordanCoin/docmap/releases/download/v0.6.0/docmap_0.6.0_darwin_amd64.tar.gz"
+      sha256 "bfe8b7ae97fe083fcf82000d81e07767f0d37f4e8096fb50426d60f01f6054d9"
 
       define_method(:install) do
         bin.install "docmap"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/JordanCoin/docmap/releases/download/v0.5.0/docmap_0.5.0_darwin_arm64.tar.gz"
-      sha256 "dea990ec055ebe0928b283025293554db26824d7bbfb4fcaff41ef0e9e4596ef"
+      url "https://github.com/JordanCoin/docmap/releases/download/v0.6.0/docmap_0.6.0_darwin_arm64.tar.gz"
+      sha256 "84e95f8ed593950748af1d625795d9d9738c82ce25446947eac72606d2684a88"
 
       define_method(:install) do
         bin.install "docmap"
@@ -29,15 +29,15 @@ class Docmap < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JordanCoin/docmap/releases/download/v0.5.0/docmap_0.5.0_linux_amd64.tar.gz"
-      sha256 "98e0d26af78f3ba6a73145b772ba8e85f4920c3c95aceafe984b2ac4fcd09689"
+      url "https://github.com/JordanCoin/docmap/releases/download/v0.6.0/docmap_0.6.0_linux_amd64.tar.gz"
+      sha256 "e608fea490db1b0fbaf1eab156fad7d322d6b800c21a6b1918d9f22026da9675"
       define_method(:install) do
         bin.install "docmap"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JordanCoin/docmap/releases/download/v0.5.0/docmap_0.5.0_linux_arm64.tar.gz"
-      sha256 "b72e81ad9a526857017046002d4638f90f368a20fc987007555c5a26f8879108"
+      url "https://github.com/JordanCoin/docmap/releases/download/v0.6.0/docmap_0.6.0_linux_arm64.tar.gz"
+      sha256 "4f4b6017fadd87975cd8952667d354f7cd683f3da96d7d0022dfd2aee32758ae"
       define_method(:install) do
         bin.install "docmap"
       end
