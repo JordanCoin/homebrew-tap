@@ -5,15 +5,15 @@
 class Codemap < Formula
   desc "Generate a brain map of your codebase for LLM context"
   homepage "https://github.com/JordanCoin/codemap"
-  version "4.9.0"
+  version "4.10.0"
   license "MIT"
 
   depends_on "ast-grep"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/JordanCoin/codemap/releases/download/v4.9.0/codemap_4.9.0_darwin_amd64.tar.gz"
-      sha256 "d092db8c5d29268144f2757e09a070daaad8c926b46892025a2d9d48b98b019d"
+      url "https://github.com/JordanCoin/codemap/releases/download/v4.10.0/codemap_4.10.0_darwin_amd64.tar.gz"
+      sha256 "c2d9264738508057d33e73759254f49a7d0ec258d58be55f4030939a9c8bb103"
 
       define_method(:install) do
         bin.install "codemap"
@@ -21,8 +21,8 @@ class Codemap < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/JordanCoin/codemap/releases/download/v4.9.0/codemap_4.9.0_darwin_arm64.tar.gz"
-      sha256 "cf01f05f6f764d51319b7f1525ec00bcd012965abafeaab76150971d66176461"
+      url "https://github.com/JordanCoin/codemap/releases/download/v4.10.0/codemap_4.10.0_darwin_arm64.tar.gz"
+      sha256 "9271f8fae5aba94c95f46e2fe0eca1734bf697bf8402237021e22874728c0fac"
 
       define_method(:install) do
         bin.install "codemap"
@@ -33,16 +33,16 @@ class Codemap < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JordanCoin/codemap/releases/download/v4.9.0/codemap_4.9.0_linux_amd64.tar.gz"
-      sha256 "7667305ce54591f91d7a53fc12dcd857b0d52a9dfa989b599e8184d64f0bc53d"
+      url "https://github.com/JordanCoin/codemap/releases/download/v4.10.0/codemap_4.10.0_linux_amd64.tar.gz"
+      sha256 "e1ecf74c9c8402bf8d9b911b3ec52d6216281b590137611ad6215c2583b133db"
       define_method(:install) do
         bin.install "codemap"
         (pkgshare/"sg-rules").install Dir["sg-rules/*.yml"] if Dir.exist?("sg-rules")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JordanCoin/codemap/releases/download/v4.9.0/codemap_4.9.0_linux_arm64.tar.gz"
-      sha256 "27db702a8ee43211995b01e376d9e4db39dcd01f4e348adc5673a7270dcdd332"
+      url "https://github.com/JordanCoin/codemap/releases/download/v4.10.0/codemap_4.10.0_linux_arm64.tar.gz"
+      sha256 "35e34dfca4b9aa14454d7ec72d4159e8c41613ee66f97ba93949dfbac92b94f3"
       define_method(:install) do
         bin.install "codemap"
         (pkgshare/"sg-rules").install Dir["sg-rules/*.yml"] if Dir.exist?("sg-rules")
@@ -51,7 +51,7 @@ class Codemap < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       The --deps mode uses ast-grep for code analysis.
     EOS
   end
