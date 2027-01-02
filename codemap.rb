@@ -5,15 +5,15 @@
 class Codemap < Formula
   desc "Generate a brain map of your codebase for LLM context"
   homepage "https://github.com/JordanCoin/codemap"
-  version "4.10.1"
+  version "4.11.0"
   license "MIT"
 
   depends_on "ast-grep"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/JordanCoin/codemap/releases/download/v4.10.1/codemap_4.10.1_darwin_amd64.tar.gz"
-      sha256 "09e70148b356001c779482e14ea068496edc90cbd9397a65697288ca8b8f8a99"
+      url "https://github.com/JordanCoin/codemap/releases/download/v4.11.0/codemap_4.11.0_darwin_amd64.tar.gz"
+      sha256 "56780c6a3d82f7774ba2323b1244f13027a06d067613af9a72ff16cfc0f6780d"
 
       define_method(:install) do
         bin.install "codemap"
@@ -21,8 +21,8 @@ class Codemap < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/JordanCoin/codemap/releases/download/v4.10.1/codemap_4.10.1_darwin_arm64.tar.gz"
-      sha256 "0188e45e1eb0a6a9268b767a9eb484152db644b9d3340b7c97c402d3eb4bdb1e"
+      url "https://github.com/JordanCoin/codemap/releases/download/v4.11.0/codemap_4.11.0_darwin_arm64.tar.gz"
+      sha256 "6281f5fc6f8fffda3a71dbb751290cddfd8d87752359f0490c17f904527cbec1"
 
       define_method(:install) do
         bin.install "codemap"
@@ -33,16 +33,16 @@ class Codemap < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JordanCoin/codemap/releases/download/v4.10.1/codemap_4.10.1_linux_amd64.tar.gz"
-      sha256 "a012d48d32784c052dc464fabc29e5f05c64425edba44bfaf45e6c02a7d39322"
+      url "https://github.com/JordanCoin/codemap/releases/download/v4.11.0/codemap_4.11.0_linux_amd64.tar.gz"
+      sha256 "2a336eb6a436aa8c159681ddecaac7fd2f9a2320f369d9191f3fb0a7e485c500"
       define_method(:install) do
         bin.install "codemap"
         (pkgshare/"sg-rules").install Dir["sg-rules/*.yml"] if Dir.exist?("sg-rules")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JordanCoin/codemap/releases/download/v4.10.1/codemap_4.10.1_linux_arm64.tar.gz"
-      sha256 "e6300178fc2b7200435257c6c4848459bbd37da39362cae5086ef6af9b205691"
+      url "https://github.com/JordanCoin/codemap/releases/download/v4.11.0/codemap_4.11.0_linux_arm64.tar.gz"
+      sha256 "7ffc54bf3973d717f0772f891998eeccf573c4fafa02441735e421369720664c"
       define_method(:install) do
         bin.install "codemap"
         (pkgshare/"sg-rules").install Dir["sg-rules/*.yml"] if Dir.exist?("sg-rules")
